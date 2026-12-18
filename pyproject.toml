@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling==1.32.4"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mase"
+version = "2.0"
+description = "A Python library for running and verifying multi-agent experiments."
+readme = "README.md"
+requires-python = ">=3.13"
+license = {file = "LICENSE"}
+dependencies = [
+    "httpx>=0.28,<0.29",
+    "pydantic>=2.12,<3",
+    "rfc8785>=0.1.4,<0.2",
+]
+
+[project.scripts]
+mase = "mase.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mase"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src",
+    "/examples",
+    "/pyproject.toml",
+    "/README.md",
+    "/LICENSE",
+    "/CITATION.cff",
+    "/CONTRIBUTING.md",
+    "/SECURITY.md",
+    "/docs",
+    "/uv.lock",
+    "/.python-version",
+    "/.env.example",
+]

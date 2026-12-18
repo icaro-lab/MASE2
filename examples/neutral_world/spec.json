@@ -1,0 +1,85 @@
+{
+  "schema_version": 3,
+  "execution_id": "00000000-0000-0000-0000-000000000064",
+  "rounds": 2,
+  "seed": null,
+  "commit_order": "declared",
+  "memory_rounds": 5,
+  "view": {
+    "tools": "possible",
+    "identity_view": "names",
+    "show_horizon": false,
+    "show_channel_members": true,
+    "inline_document_bytes": 8192,
+    "private_notes": false
+  },
+  "participants": [
+    {
+      "participant_id": "00000000-0000-0000-0000-000000000001",
+      "name": "A",
+      "active": true,
+      "mode": "scripted",
+      "policy_id": "local",
+      "policy_version": "1",
+      "policy_digest": null,
+      "shown": null
+    },
+    {
+      "participant_id": "00000000-0000-0000-0000-000000000002",
+      "name": "B",
+      "active": true,
+      "mode": "scripted",
+      "policy_id": "local",
+      "policy_version": "1",
+      "policy_digest": null,
+      "shown": null
+    },
+    {
+      "participant_id": "00000000-0000-0000-0000-000000000003",
+      "name": "C",
+      "active": true,
+      "mode": "scripted",
+      "policy_id": "local",
+      "policy_version": "1",
+      "policy_digest": null,
+      "shown": null
+    }
+  ],
+  "groups": {},
+  "records": [
+    {
+      "record_id": "counter",
+      "name": null,
+      "value": 0,
+      "access": {
+        "read": [
+          "@all"
+        ],
+        "write": [
+          "A",
+          "B"
+        ]
+      },
+      "ceiling": null,
+      "write_check": "version"
+    }
+  ],
+  "documents": [],
+  "channels": [],
+  "scopes": [],
+  "factories": [],
+  "provider_payers": [],
+  "interventions": [],
+  "limits": {
+    "max_actions_per_round": 8,
+    "max_reads_per_turn": 3,
+    "max_steps_per_turn": 6,
+    "max_message_bytes": 16384,
+    "max_record_bytes": 1048576,
+    "max_document_bytes": 1048576,
+    "max_total_document_bytes": 268435456,
+    "max_failed_decisions": null,
+    "max_evidence_bytes": 1073741824,
+    "wall_limit_seconds": 60
+  }
+}

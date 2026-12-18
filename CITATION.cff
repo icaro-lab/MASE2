@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite MASE with the Git commit used for the experiment."
+title: "MASE"
+type: software
+authors:
+  - name: "noostrata"
+    website: "https://github.com/noostrata"
+version: "2.0"
+license: Apache-2.0
+abstract: "MASE is a Python library for studying how agents communicate and make decisions in a shared environment."
+keywords:
+  - multi-agent systems
+  - language models
+  - experimental methods
